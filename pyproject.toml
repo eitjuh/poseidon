@@ -1,0 +1,13 @@
+[project]
+name = "poseidon-experiments"
+version = "0.1.0"
+description = "Hands-on experiments with Poseidon / Poseidon2 (KoalaBear, EF bounty parameters)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["vendor/poseidon-tools"]

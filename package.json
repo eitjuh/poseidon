@@ -1,0 +1,15 @@
+{
+  "name": "poseidon-experiments",
+  "private": true,
+  "scripts": {
+    "setup": "bash scripts/setup.sh",
+    "test": "bash scripts/run.sh pytest tests/ -v",
+    "exp": "bash scripts/run.sh python -m experiments.run_all",
+    "exp:field": "bash scripts/run.sh python experiments/01_field_and_sbox.py",
+    "exp:vectors": "bash scripts/run.sh python experiments/02_plonky3_vectors.py",
+    "exp:trace": "bash scripts/run.sh python experiments/03_round_trace.py",
+    "exp:bounty": "bash scripts/run.sh python experiments/04_bounty_instances.py",
+    "exp:mds": "bash scripts/run.sh python experiments/05_mds_security_snapshot.py",
+    "exp:cico": "bash scripts/run.sh python experiments/06_cico_relaxed_search.py"
+  }
+}
